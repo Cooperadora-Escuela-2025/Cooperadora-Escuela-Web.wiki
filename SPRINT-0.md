@@ -28,7 +28,7 @@ Se realizó la primera reunión con todos todo el equipo a través de [Google Me
 
 **2. Evaluación de pros y contras de continuar con los proyectos iniciados el año anterior.**
 
- Debido a que la propuesta de la materia es continuar con el proyecto desarrollado anteriormente, nuestra situación como grupo(ya que nuestros equipos se disolvieron) nos llevó a la conclusión de que lo más conveniente sería empezar un proyecto nuevo desde cero  cumpliendo con los requerimientos actuales. Finalmente concluimos realizar el proyecto de Cooperadora Escuela.
+ Debido a que la propuesta de la materia es continuar con el proyecto desarrollado anteriormente, nuestra situación como grupo(ya que nuestros equipos se disolvieron) nos llevó a la conclusión de que lo más conveniente sería empezar un proyecto nuevo web y móvil desde cero  cumpliendo con los requerimientos actuales. Finalmente concluimos realizar el proyecto de Cooperadora Escuela.
 
 
 
@@ -68,6 +68,10 @@ Diagramas**
 
 Historias de Usuario**
 > Comenzamos a pensar las US más básicas con sus respectivas tareas.
+
+Proyecto kanban
+> Se decidio crean un kanban que se utilizara para el proyecto web y movil
+
 
 
 ***
