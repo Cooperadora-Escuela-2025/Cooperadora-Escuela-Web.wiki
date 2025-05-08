@@ -1,4 +1,18 @@
 ## Dailys
+## Equipo Scrum:
+* Scrum Master: 
+> * Rodrigo Leiva
+* Developer Team: 
+
+> * Estela Margarita Bravo
+> * Jonatan Ezequiel Acuña
+### Salida del proyecto
+> * Aisha Jennifer Amaya
+
+***
+-25 de abril
+> La compañera Aisha Jennifer Amaya tomó la decisión de no formar más parte del equipo.
+El resto de los integrantes se reunió para organizar y dividir las tareas restantes del sprint.
 
 
 
