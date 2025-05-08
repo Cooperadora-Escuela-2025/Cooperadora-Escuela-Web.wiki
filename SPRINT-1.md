@@ -14,8 +14,11 @@
 > La compañera Aisha Jennifer Amaya tomó la decisión de no formar más parte del equipo.
 El resto de los integrantes se reunió para organizar y dividir las tareas restantes del sprint.
 
+-1 de mayo
+> 
 
-
+-6 de mayo
+> Se corrige los puntos remarcados del sprint 0. 
 ***
 ## Rúbricas de valoración Sprint 1 Fecha de cierre 14/05/25
 
