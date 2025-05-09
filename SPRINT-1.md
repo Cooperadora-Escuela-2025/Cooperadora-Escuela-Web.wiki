@@ -45,9 +45,10 @@ El resto de los integrantes se reunió para organizar y dividir las tareas resta
 ***
 
 -6 de mayo
-> Se corrige los puntos remarcados del sprint 0. 
-Se crea una wiki en el proyecto web que se utilizara para registrar todos los sprint.
-Se etiqueta las us diferenciándolas de web o móvil
+> Se corrige los puntos remarcados del sprint 0 como: 
+*  Crear la wiki en el proyecto web que se utilizara para registrar todos los sprint.
+* Se etiqueta las us diferenciándolas de web o móvil
+* Dejar registrado en el readme de que se trata el proyecto
 ***
 ## Rúbricas de valoración Sprint 1 Fecha de cierre 14/05/25
 
