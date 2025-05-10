@@ -75,17 +75,3 @@ Proyecto kanban
 
 
 ***
-
-# **Rúbricas de valoración Sprint 0 Fecha de cierre: 22/04/2025
-**
-
-*     Logra conectarse a la Organización/ repositorio GitHub.
-*     Logra agregar Issues como Historia de Usuarios.
-*     Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
-*     Logra realizar Commit/historial Wiki/carga de issues: queda registro de participación de todos los miembros del grupo
-*     Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo
-*     Respeta Nomenclatura de las issues sugeridas
-*     Asigna y distribuye issues a cada miembro del equipo: 
-*     Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requerimientos.
-*     Utiliza kanban (Product Backlog, ToDo, In process, Finished).
-*     Logra Esquematizar el proyecto web (Mapa de sitio)
