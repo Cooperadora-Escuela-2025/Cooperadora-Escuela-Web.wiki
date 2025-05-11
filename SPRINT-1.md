@@ -35,9 +35,11 @@ El resto de los integrantes se reunió para organizar y dividir las tareas resta
 
 * Desarrollo del perfil de usuario.
 
-* CRUD de usuarios completo (crear, editar, eliminar, listar).
+* Desarrollo de tramites.
 
 * Gestión de autenticación con tokens (JWT)
+
+* CRUD de usuarios completo (crear, editar, eliminar, listar).
 
 * Implementado tanto en el backend (Django) como en el frontend (Angular).
 
