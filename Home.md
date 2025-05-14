@@ -11,3 +11,6 @@
 
 ***
 Este proyecto tiene como objetivo desarrollar una plataforma web para una cooperadora escolar que permita a los padres y tutores gestionar diversos trámites relacionados con la escuela de manera fácil y eficiente.
+
+***
+## En esta wiki se dejará constancia de los sprint correspondiente del proyecto web y móvil
