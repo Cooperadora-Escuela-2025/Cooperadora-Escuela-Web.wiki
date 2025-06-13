@@ -5,14 +5,13 @@
 
 | Categoría         | Puntuación |
 |-------------------|------------|
-| Accesibilidad     | 92/100     |
+| Accesibilidad     | 94/100     |
 | SEO               | 91/100     |
 | Recomendaciones   | 96/100     |
-| Rendimiento       | 64/100     |
+| Rendimiento       | 65/100     |
 
 
-Se adjuntan informe: [accesibilidad web.pdf](https://github.com/user-attachments/files/20582829/accesibilidad.web.pdf)
-
+Se adjuntan informe: [web-accesibilidad.pdf](https://github.com/user-attachments/files/20729179/web-accesibilidad.pdf)
 
 ***
 ## Accesibilidad Móvil
